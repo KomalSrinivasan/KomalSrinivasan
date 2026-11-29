@@ -215,12 +215,12 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 
 | Metric | Count |
 |---|---:|
-| Total contributions | 3307 |
-| Total commits | 285 |
-| Pull requests opened | 38 |
+| Total contributions | 3323 |
+| Total commits | 286 |
+| Pull requests opened | 39 |
 | Pull requests merged | 22 |
-| Issues opened | 2 |
-| PR reviews | 1 |
+| Issues opened | 4 |
+| PR reviews | 4 |
 | Current streak (days) | 9 |
 | Longest streak (days) | 14 |
 
@@ -241,12 +241,12 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 
 | Metric | Count |
 |---|---:|
-| Total contributions | 2939 |
-| Total commits | 112 |
-| Pull requests opened | 38 |
+| Total contributions | 2955 |
+| Total commits | 113 |
+| Pull requests opened | 39 |
 | Pull requests merged | 22 |
-| Issues opened | 2 |
-| PR reviews | 1 |
+| Issues opened | 4 |
+| PR reviews | 4 |
 | Current streak (days) | 9 |
 | Longest streak (days) | 14 |
 
