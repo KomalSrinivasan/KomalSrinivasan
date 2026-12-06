@@ -215,7 +215,7 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 
 | Metric | Count |
 |---|---:|
-| Total contributions | 3517 |
+| Total contributions | 3516 |
 | Total commits | 376 |
 | Pull requests opened | 50 |
 | Pull requests merged | 23 |
@@ -241,7 +241,7 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 
 | Metric | Count |
 |---|---:|
-| Total contributions | 3149 |
+| Total contributions | 3148 |
 | Total commits | 203 |
 | Pull requests opened | 50 |
 | Pull requests merged | 23 |
