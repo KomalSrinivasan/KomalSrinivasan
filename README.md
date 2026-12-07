@@ -221,7 +221,7 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 | Pull requests merged | 23 |
 | Issues opened | 7 |
 | PR reviews | 4 |
-| Current streak (days) | 16 |
+| Current streak (days) | 0 |
 | Longest streak (days) | 16 |
 
 ### Year 2025
@@ -247,7 +247,7 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 | Pull requests merged | 23 |
 | Issues opened | 7 |
 | PR reviews | 4 |
-| Current streak (days) | 16 |
+| Current streak (days) | 0 |
 | Longest streak (days) | 16 |
 
 <!-- GITHUB-STATS:END -->
