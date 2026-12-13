@@ -186,20 +186,20 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 
 ## 📝 Latest Blog Posts
 
-<!-- BLOG-POST-LIST:START -->- [The Model Context Protocol: The Missing Link in AI Development](https://komalvardhan.medium.com/the-model-context-protocol-the-missing-link-in-ai-development-af40a57fe553?source=rss-cc691a1c3cea------2)
-  <sub>Mon Jul 07 2025 4:55 AM</sub>
+<!-- BLOG-POST-LIST:START -->- [I Put an LLM on Top of My Knowledge Graph. It Bought 2.7 Points for 12x the Cost.](https://komalvardhan.medium.com/i-put-an-llm-on-top-of-my-knowledge-graph-it-bought-2-7-points-for-12x-the-cost-e080f35eb45b?source=rss-cc691a1c3cea------2)
+  <sub>Sun Dec 13 2026 8:55 AM</sub>
 
-- [Your Privacy Is at Stake — And It’s Worse Than You Think](https://pub.aimind.so/your-privacy-is-at-stake-and-its-worse-than-you-think-39c14800f1c8?source=rss-cc691a1c3cea------2)
-  <sub>Tue Apr 01 2025 6:08 AM</sub>
+- [I Cloned My Voice With Sarvam and a Free Local Model. The Loser Got the Job.](https://komalvardhan.medium.com/i-cloned-my-voice-with-sarvam-and-a-free-local-model-the-loser-got-the-job-ab87b3994bfd?source=rss-cc691a1c3cea------2)
+  <sub>Mon Nov 23 2026 12:00 PM</sub>
 
-- [DeepSeek: The Chinese AI Revolution](https://pub.aimind.so/deepseek-the-chinese-ai-revolution-776cefb11365?source=rss-cc691a1c3cea------2)
-  <sub>Tue Jan 28 2025 3:53 AM</sub>
+- [The Testing Team Didn’t Die. It Became the Most Important Engineering Role in AI](https://komalvardhan.medium.com/the-testing-team-didnt-die-it-became-the-most-important-engineering-role-in-ai-ecf366c40622?source=rss-cc691a1c3cea------2)
+  <sub>Wed Apr 29 2026 12:00 AM</sub>
 
-- [Understanding the Shift in Software Development Jobs: Where Have They Gone?](https://komalvardhan.medium.com/understanding-the-shift-in-software-development-jobs-where-have-they-gone-467ea7ac8779?source=rss-cc691a1c3cea------2)
-  <sub>Thu Dec 05 2024 10:30 PM</sub>
+- [Why Your Frontend Can’t Talk to Your Backend: CORS, SOP, and the Preflight Dance](https://komalvardhan.medium.com/why-your-frontend-cant-talk-to-your-backend-cors-sop-and-the-preflight-dance-87ad90e2dd8f?source=rss-cc691a1c3cea------2)
+  <sub>Thu Apr 23 2026 9:42 PM</sub>
 
-- [The Ultimate Guide to Getting the Most Out of Life: Time Management for Mortals](https://komalvardhan.medium.com/the-ultimate-guide-to-getting-the-most-out-of-life-time-management-for-mortals-cec616e47417?source=rss-cc691a1c3cea------2)
-  <sub>Thu Dec 05 2024 4:30 PM</sub>
+- [Building Voice Agents with Azure OpenAI Realtime API](https://komalvardhan.medium.com/building-voice-agents-with-azure-openai-realtime-api-85e5580841ad?source=rss-cc691a1c3cea------2)
+  <sub>Wed Apr 22 2026 9:22 PM</sub>
 
 <!-- BLOG-POST-LIST:END -->
 
