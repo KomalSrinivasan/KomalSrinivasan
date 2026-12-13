@@ -215,13 +215,13 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 
 | Metric | Count |
 |---|---:|
-| Total contributions | 3722 |
+| Total contributions | 3763 |
 | Total commits | 381 |
-| Pull requests opened | 54 |
+| Pull requests opened | 57 |
 | Pull requests merged | 26 |
 | Issues opened | 7 |
 | PR reviews | 4 |
-| Current streak (days) | 6 |
+| Current streak (days) | 7 |
 | Longest streak (days) | 16 |
 
 ### Year 2025
@@ -241,13 +241,13 @@ I study how to evaluate LLMs and agents reliably and reproducibly, how agents bu
 
 | Metric | Count |
 |---|---:|
-| Total contributions | 3354 |
+| Total contributions | 3395 |
 | Total commits | 208 |
-| Pull requests opened | 54 |
+| Pull requests opened | 57 |
 | Pull requests merged | 26 |
 | Issues opened | 7 |
 | PR reviews | 4 |
-| Current streak (days) | 6 |
+| Current streak (days) | 7 |
 | Longest streak (days) | 16 |
 
 <!-- GITHUB-STATS:END -->
