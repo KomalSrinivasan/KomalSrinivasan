@@ -9,6 +9,7 @@ Agent protocols · Agent evals and reliability · Voice AI for Indian languages
 <a href="https://komalvardhan.com"><img src="https://img.shields.io/badge/Website-komalvardhan.com-111111?style=flat-square" alt="Website"/></a>
 <a href="https://www.linkedin.com/in/komalvardhanlolugu/"><img src="https://img.shields.io/badge/LinkedIn-komalvardhanlolugu-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:komalsrinivasan.l@gmail.com"><img src="https://img.shields.io/badge/Email-komalsrinivasan.l%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://komalvardhan.medium.com/"><img src="https://img.shields.io/badge/Medium-komalvardhan-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
 <a href="https://komalvardhanlolugu.substack.com"><img src="https://img.shields.io/badge/Substack-Newsletter-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Substack"/></a>
 <a href="https://orcid.org/0009-0004-7698-5499"><img src="https://img.shields.io/badge/ORCID-0009--0004--7698--5499-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/></a>
 <a href="https://openreview.net/profile?id=~Komal_Vardhan_Lolugu1"><img src="https://img.shields.io/badge/OpenReview-Profile-8C1B13?style=flat-square" alt="OpenReview"/></a>
@@ -74,7 +75,7 @@ Last 12 months: **4,200+ contributions**, **750+ pull requests** and **130+ code
 - [I put an LLM on top of my knowledge graph. It bought 2.7 points for 12x the cost.](https://www.komalvardhan.com/blogs/graph-vs-llm-vs-vector-lastline)
 - [I cloned my voice with Sarvam and a free local model. The loser got the job.](https://www.komalvardhan.com/blogs/voice-cloning-sarvam-vs-chatterbox-local-benchmark)
 
-More at [komalvardhan.com/blogs](https://www.komalvardhan.com/blogs).
+More at [komalvardhan.com/blogs](https://www.komalvardhan.com/blogs). Also on [Medium](https://komalvardhan.medium.com/) and [Substack](https://komalvardhanlolugu.substack.com).
 
 ## Toolkit
 
