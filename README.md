@@ -33,24 +33,61 @@ By day I'm Lead Product Engineer at [Oraczen](https://github.com/oraczen), where
 
 ## Selected work
 
-| Project | What it is |
-|---|---|
-| [ucp-fault-injection](https://github.com/KomalSrinivasan/ucp-fault-injection) | Injects 11 hand-written faults into the Universal Commerce Protocol reference server. Its own tests caught 8, the conformance suite caught 9, and each missed faults the other found. |
-| [certified-task-factory](https://github.com/KomalSrinivasan/certified-task-factory) | Turns a pinned release of pallets/click into Harbor coding tasks and refuses to ship one until it proves five properties, including resistance to reward hacks. Built for the Innodata AI Hackathon. |
-| [Saakh](https://github.com/KomalSrinivasan/saakh) | Kisan Credit Card loan appraisal on a phone for cooperative bank officers. AI reads land records and voice in 22 Indian languages, a rules engine computes every rupee and cites the RBI paragraph, the officer decides. Live voice version: [saakh-live](https://github.com/KomalSrinivasan/saakh-live). |
-| [LastLine](https://github.com/KomalSrinivasan/lastline) | Predicts antibiotic resistance drug by drug from a bacterial genome and shows the graph path and lab evidence behind every call. Built on 13,635 lab-tested isolates. [Try it in the browser](https://lastline.komalvardhan.com). |
-| [OpenRFQ supplier kit](https://github.com/KomalSrinivasan/openrfq-supplier-kit) | Lets a supplier answer an agent-run RFQ from their own static site. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/KomalSrinivasan/ucp-fault-injection">ucp-fault-injection</a></h3>
+<p>Injects 11 hand-written faults into the Universal Commerce Protocol reference server. Its own tests caught 8, the conformance suite caught 9, and each missed faults the other found.</p>
+<p><sub>Python · pytest · UCP</sub></p>
+<p><a href="https://github.com/KomalSrinivasan/ucp-fault-injection">Repo</a> · <a href="https://github.com/KomalSrinivasan/ucp-fault-injection/blob/main/results.md">Results</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/KomalSrinivasan/certified-task-factory">certified-task-factory</a></h3>
+<p>Turns a pinned release of pallets/click into Harbor coding tasks and refuses to ship one until it proves five properties, including resistance to reward hacks.</p>
+<p><sub>Python · Docker · Harbor · Innodata AI Hackathon</sub></p>
+<p><a href="https://taskfactory.komalvardhan.com">Project page</a> · <a href="https://github.com/KomalSrinivasan/certified-task-factory">Repo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/KomalSrinivasan/saakh">Saakh</a></h3>
+<p>Kisan Credit Card loan appraisal on a phone for cooperative bank officers. AI reads land records and voice in 22 Indian languages, a rules engine computes every rupee and cites the RBI paragraph, the officer decides.</p>
+<p><sub>TypeScript · Sarvam · Claude · BUILD 2036 (TiE x Hack2skill)</sub></p>
+<p><a href="https://saakh.komalvardhan.com">Live app</a> · <a href="https://youtu.be/9zBEhxIetQs">Demo video</a> · <a href="https://github.com/KomalSrinivasan/saakh">Repo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/KomalSrinivasan/saakh-live">Saakh Live</a></h3>
+<p>Voice-first version of Saakh. The officer talks in Hinglish, a rules engine does the maths.</p>
+<p><sub>TypeScript · Gemini Live</sub></p>
+<p><a href="https://github.com/KomalSrinivasan/saakh-live">Repo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/KomalSrinivasan/lastline">LastLine</a></h3>
+<p>Predicts antibiotic resistance drug by drug from a bacterial genome and shows the graph path and lab evidence behind every call. Built on 13,635 lab-tested isolates.</p>
+<p><sub>Python · Relate graph DB · MCP</sub></p>
+<p><a href="https://lastline.komalvardhan.com">Try it</a> · <a href="https://github.com/KomalSrinivasan/lastline">Repo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/KomalSrinivasan/openrfq-supplier-kit">OpenRFQ supplier kit</a></h3>
+<p>Lets a supplier answer an agent-run RFQ from their own static site. Award, receipt and invoice match run as code in the buyer's browser.</p>
+<p><sub>JavaScript · Agentic web</sub></p>
+<p><a href="https://github.com/KomalSrinivasan/openrfq-supplier-kit">Repo</a></p>
+</td>
+</tr>
+</table>
 
 ## Open source
 
 | Project | Contribution | PRs |
 |---|---|---|
-| [Universal Commerce Protocol](https://github.com/Universal-Commerce-Protocol) | Buyer-side conformance tests, spec and sample fixes, working drafts for B2B reconciliation and multi-supplier RFQ extensions | 4 merged, 8 open |
-| [agentic-web](https://github.com/cognizant-ai-labs/agentic-web) | OpenRFQ in the site directory, tool-call fix, peer-policy and redirect hardening | 2 merged, 4 open |
-| [drift-ui](https://github.com/drift-ui/ui) | Components for a shadcn-compatible registry | 11 merged |
-| [OpenMed](https://github.com/maziyarpanahi/openmed) | Deterministic audio and image pipeline utilities for on-device clinical AI | 5 merged |
-| [Dograh](https://github.com/dograh-hq/dograh) | Workflow runs for invited org members in an open-source voice AI platform | 1 merged |
-| [NANDA Index](https://github.com/projnanda/nanda-index-v2) | Agent registry interop fixes | 2 open |
+| <img src="https://github.com/Universal-Commerce-Protocol.png?size=40" width="20" height="20" alt=""/> [Universal Commerce Protocol](https://github.com/Universal-Commerce-Protocol) | Buyer-side conformance tests, spec and sample fixes, working drafts for B2B reconciliation and multi-supplier RFQ extensions | 4 merged, 8 open |
+| <img src="https://github.com/cognizant-ai-labs.png?size=40" width="20" height="20" alt=""/> [agentic-web](https://github.com/cognizant-ai-labs/agentic-web) | OpenRFQ in the site directory, tool-call fix, peer-policy and redirect hardening | 2 merged, 4 open |
+| <img src="https://github.com/drift-ui.png?size=40" width="20" height="20" alt=""/> [drift-ui](https://github.com/drift-ui/ui) | Components for a shadcn-compatible registry | 11 merged |
+| <img src="https://github.com/maziyarpanahi.png?size=40" width="20" height="20" alt=""/> [OpenMed](https://github.com/maziyarpanahi/openmed) | Deterministic audio and image pipeline utilities for on-device clinical AI | 5 merged |
+| <img src="https://github.com/dograh-hq.png?size=40" width="20" height="20" alt=""/> [Dograh](https://github.com/dograh-hq/dograh) | Workflow runs for invited org members in an open-source voice AI platform | 1 merged |
+| <img src="https://github.com/projnanda.png?size=40" width="20" height="20" alt=""/> [NANDA Index](https://github.com/projnanda/nanda-index-v2) | Agent registry interop fixes | 2 open |
 
 [All my pull requests](https://github.com/pulls?q=is%3Apr+author%3AKomalSrinivasan+-user%3AKomalSrinivasan+-user%3Aoraczen+-user%3APowerUp-by-KV)
 
@@ -71,9 +108,9 @@ Last 12 months: **4,200+ contributions**, **750+ pull requests** and **130+ code
 
 ## Writing
 
-- [I attacked my own graders first. 30 of 45 reward hacks scored a perfect 1.0.](https://www.komalvardhan.com/blogs/hack-proof-graders)
-- [I put an LLM on top of my knowledge graph. It bought 2.7 points for 12x the cost.](https://www.komalvardhan.com/blogs/graph-vs-llm-vs-vector-lastline)
-- [I cloned my voice with Sarvam and a free local model. The loser got the job.](https://www.komalvardhan.com/blogs/voice-cloning-sarvam-vs-chatterbox-local-benchmark)
+- [I attacked my own graders first. 30 of 45 reward hacks scored a perfect 1.0.](https://www.komalvardhan.com/blogs/hack-proof-graders) <sub>Dec 2026</sub>
+- [I put an LLM on top of my knowledge graph. It bought 2.7 points for 12x the cost.](https://www.komalvardhan.com/blogs/graph-vs-llm-vs-vector-lastline) <sub>Dec 2026</sub>
+- [I cloned my voice with Sarvam and a free local model. The loser got the job.](https://www.komalvardhan.com/blogs/voice-cloning-sarvam-vs-chatterbox-local-benchmark) <sub>Nov 2026</sub>
 
 More at [komalvardhan.com/blogs](https://www.komalvardhan.com/blogs). Also on [Medium](https://komalvardhan.medium.com/) and [Substack](https://komalvardhanlolugu.substack.com).
 
