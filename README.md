@@ -1,8 +1,23 @@
+<div align="center">
+
 # Komal Vardhan Lolugu
 
-**AI Architect and independent researcher.** I study whether autonomous agents can be trusted to act. Most of my work sits where agents from different companies trade with each other, and where the tests meant to catch them failing don't.
+**AI Architect · Independent Researcher**
 
-[komalvardhan.com](https://komalvardhan.com) · [LinkedIn](https://www.linkedin.com/in/komalvardhanlolugu/) · [Substack](https://komalvardhanlolugu.substack.com) · [ORCID](https://orcid.org/0009-0004-7698-5499) · [OpenReview](https://openreview.net/profile?id=~Komal_Vardhan_Lolugu1) · [Email](mailto:komalsrinivasan.l@gmail.com)
+Agent protocols · Agent evals and reliability · Voice AI for Indian languages
+
+<a href="https://komalvardhan.com"><img src="https://img.shields.io/badge/Website-komalvardhan.com-111111?style=flat-square" alt="Website"/></a>
+<a href="https://www.linkedin.com/in/komalvardhanlolugu/"><img src="https://img.shields.io/badge/LinkedIn-komalvardhanlolugu-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:komalsrinivasan.l@gmail.com"><img src="https://img.shields.io/badge/Email-komalsrinivasan.l%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://komalvardhanlolugu.substack.com"><img src="https://img.shields.io/badge/Substack-Newsletter-FF6719?style=flat-square&logo=substack&logoColor=white" alt="Substack"/></a>
+<a href="https://orcid.org/0009-0004-7698-5499"><img src="https://img.shields.io/badge/ORCID-0009--0004--7698--5499-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/></a>
+<a href="https://openreview.net/profile?id=~Komal_Vardhan_Lolugu1"><img src="https://img.shields.io/badge/OpenReview-Profile-8C1B13?style=flat-square" alt="OpenReview"/></a>
+
+</div>
+
+---
+
+I study whether autonomous agents can be trusted to act. Most of my work sits where agents from different companies trade with each other, and where the tests meant to catch them failing don't.
 
 By day I'm Lead Product Engineer at [Oraczen](https://github.com/oraczen), where I build production GenAI systems: voice agents and knowledge-graph platforms. My research is done independently. Based in Hyderabad.
 
@@ -38,6 +53,21 @@ By day I'm Lead Product Engineer at [Oraczen](https://github.com/oraczen), where
 
 [All my pull requests](https://github.com/pulls?q=is%3Apr+author%3AKomalSrinivasan+-user%3AKomalSrinivasan+-user%3Aoraczen+-user%3APowerUp-by-KV)
 
+## GitHub activity
+
+Last 12 months: **4,200+ contributions**, **750+ pull requests** and **130+ code reviews** across 41 repositories (private work included).
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=KomalSrinivasan&theme=dark&hide_border=true&background=00000000" />
+  <img src="https://streak-stats.demolab.com/?user=KomalSrinivasan&theme=default&hide_border=true&background=00000000" alt="GitHub contribution streak for KomalSrinivasan" />
+</picture>
+
+<img src="https://ghchart.rshah.org/2f81f7/KomalSrinivasan" alt="GitHub contribution graph for KomalSrinivasan, last 12 months" width="100%" />
+
+</div>
+
 ## Writing
 
 - [I attacked my own graders first. 30 of 45 reward hacks scored a perfect 1.0.](https://www.komalvardhan.com/blogs/hack-proof-graders)
@@ -52,4 +82,8 @@ More at [komalvardhan.com/blogs](https://www.komalvardhan.com/blogs).
 
 **Certifications:** Claude Certified Architect, Foundations (Anthropic) · Microsoft Certified: DevOps Engineer Expert · Microsoft Certified: Azure Developer Associate
 
-Open to research collaborations on agent protocols and evals. Email works best.
+## Get in touch
+
+Open to research collaborations, reviewing, and conversations on agent protocols and evals.
+
+**Email:** [komalsrinivasan.l@gmail.com](mailto:komalsrinivasan.l@gmail.com) · **LinkedIn:** [komalvardhanlolugu](https://www.linkedin.com/in/komalvardhanlolugu/)
