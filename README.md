@@ -28,7 +28,7 @@ By day I'm Lead Product Engineer at [Oraczen](https://github.com/oraczen), where
 |---|---|---|
 | Agent commerce protocols | How do agents owned by different companies quote, buy and settle without a trusted middleman? | [UCP](https://github.com/Universal-Commerce-Protocol/ucp) spec and conformance PRs, [OpenRFQ supplier kit](https://github.com/KomalSrinivasan/openrfq-supplier-kit) |
 | Agent evals and reliability | Do our tests and graders catch what they claim to catch? | [ucp-fault-injection](https://github.com/KomalSrinivasan/ucp-fault-injection), [certified-task-factory](https://github.com/KomalSrinivasan/certified-task-factory) |
-| Agent security | Where do browser agent runtimes let consent and policy checks slip? | Peer-policy and redirect fixes in [agentic-web](https://github.com/cognizant-ai-labs/agentic-web) |
+| Agent security | Where do browser agent runtimes let consent and policy checks slip? | Peer-policy and redirect fixes in [agentic-web](https://github.com/cognizant-ai-labs/agentic-web), a false-hold fix in [Agent Customs](https://github.com/montbaga/agent-customs/issues/115) |
 | Voice and Indic AI | Can voice agents do real work in Indian languages, with the maths left to code? | [Saakh](https://github.com/KomalSrinivasan/saakh), [voice cloning benchmark](https://www.komalvardhan.com/blogs/voice-cloning-sarvam-vs-chatterbox-local-benchmark) |
 
 ## Selected work
@@ -71,9 +71,9 @@ By day I'm Lead Product Engineer at [Oraczen](https://github.com/oraczen), where
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/KomalSrinivasan/openrfq-supplier-kit">OpenRFQ supplier kit</a></h3>
-<p>Lets a supplier answer an agent-run RFQ from their own static site. Award, receipt and invoice match run as code in the buyer's browser.</p>
-<p><sub>JavaScript · Agentic web</sub></p>
-<p><a href="https://github.com/KomalSrinivasan/openrfq-supplier-kit">Repo</a></p>
+<p>Lets a supplier answer an agent-run RFQ from their own static site. Award, receipt and invoice match run as code in the buyer's browser. The live buyer desk and both supplier sites pass the official agentic-web Stage 1 checker and carry signed Agent Customs stamps.</p>
+<p><sub>JavaScript · Agentic web · Open Agentic Web Challenge</sub></p>
+<p><a href="https://lab-buyer.komalvardhan.com">Buyer desk</a> · <a href="https://lab-sa.komalvardhan.com">Supplier A</a> · <a href="https://lab-sb.komalvardhan.com">Supplier B</a> · <a href="https://github.com/KomalSrinivasan/openrfq-supplier-kit">Repo</a></p>
 </td>
 </tr>
 </table>
@@ -82,8 +82,9 @@ By day I'm Lead Product Engineer at [Oraczen](https://github.com/oraczen), where
 
 | Project | Contribution | PRs |
 |---|---|---|
-| <img src="https://github.com/Universal-Commerce-Protocol.png?size=40" width="20" height="20" alt=""/> [Universal Commerce Protocol](https://github.com/Universal-Commerce-Protocol) | Buyer-side conformance tests, spec and sample fixes, working drafts for B2B reconciliation and multi-supplier RFQ extensions | 4 merged, 8 open |
-| <img src="https://github.com/cognizant-ai-labs.png?size=40" width="20" height="20" alt=""/> [agentic-web](https://github.com/cognizant-ai-labs/agentic-web) | OpenRFQ in the site directory, tool-call fix, peer-policy and redirect hardening | 2 merged, 4 open |
+| <img src="https://github.com/Universal-Commerce-Protocol.png?size=40" width="20" height="20" alt=""/> [Universal Commerce Protocol](https://github.com/Universal-Commerce-Protocol) | Buyer-side conformance tests, spec and sample fixes, working drafts for B2B reconciliation and multi-supplier RFQ extensions | 11 merged, 20 open |
+| <img src="https://github.com/cognizant-ai-labs.png?size=40" width="20" height="20" alt=""/> [agentic-web](https://github.com/cognizant-ai-labs/agentic-web) | OpenRFQ buyer desk and suppliers in the site directory, tool-call fix, peer-policy, redirect and key-leak hardening | 7 merged, 2 open |
+| <img src="https://github.com/montbaga.png?size=40" width="20" height="20" alt=""/> [Agent Customs](https://github.com/montbaga/agent-customs) | Reported a false hold on two-network sites ([#115](https://github.com/montbaga/agent-customs/issues/115), fixed in 1.5.1); 4 OpenRFQ lab sites listed for signed stamps | Issues |
 | <img src="https://github.com/drift-ui.png?size=40" width="20" height="20" alt=""/> [drift-ui](https://github.com/drift-ui/ui) | Components for a shadcn-compatible registry | 11 merged |
 | <img src="https://github.com/maziyarpanahi.png?size=40" width="20" height="20" alt=""/> [OpenMed](https://github.com/maziyarpanahi/openmed) | Deterministic audio and image pipeline utilities for on-device clinical AI | 5 merged |
 | <img src="https://github.com/dograh-hq.png?size=40" width="20" height="20" alt=""/> [Dograh](https://github.com/dograh-hq/dograh) | Workflow runs for invited org members in an open-source voice AI platform | 1 merged |
@@ -108,6 +109,7 @@ Last 12 months: **4,200+ contributions**, **750+ pull requests** and **130+ code
 
 ## Writing
 
+- [I scanned 477 popular repos for the Year 2038 bug. The OS is fixed. App code isn't.](https://www.komalvardhan.com/blogs/year-2038-bug-popular-repos) <sub>Dec 2026</sub>
 - [I attacked my own graders first. 30 of 45 reward hacks scored a perfect 1.0.](https://www.komalvardhan.com/blogs/hack-proof-graders) <sub>Dec 2026</sub>
 - [I put an LLM on top of my knowledge graph. It bought 2.7 points for 12x the cost.](https://www.komalvardhan.com/blogs/graph-vs-llm-vs-vector-lastline) <sub>Dec 2026</sub>
 - [I cloned my voice with Sarvam and a free local model. The loser got the job.](https://www.komalvardhan.com/blogs/voice-cloning-sarvam-vs-chatterbox-local-benchmark) <sub>Nov 2026</sub>
